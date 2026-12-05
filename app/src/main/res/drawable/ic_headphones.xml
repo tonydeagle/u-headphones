@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Headband arch -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,13v-1a8,8 0 0,1 16,0v1"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Left earcup -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,13h2.5a2,2 0 0,1 2,2v3a2,2 0 0,1 -2,2H5.5A1.5,1.5 0 0,1 4,18.5V13z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Right earcup -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M20,13h-2.5a2,2 0 0,0 -2,2v3a2,2 0 0,0 2,2h1a1.5,1.5 0 0,0 1.5,-1.5V13z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

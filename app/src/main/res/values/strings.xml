@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">U Headphones</string>
+    <string name="headset_default_title">Sony WH</string>
+    <string name="choose_headset">Select headphones</string>
+    <string name="switch_headset_action">Switch headphones</string>
+
+    <!-- Listening modes -->
+    <string name="noise_control">Noise control</string>
+    <string name="noise_cancelling">Noise cancelling</string>
+    <string name="ambient">Ambient</string>
+    <string name="off">Off</string>
+    <string name="wind_reduction">Wind reduction</string>
+    <string name="noise_cancelling_subtitle">Blocking outside sound</string>
+    <string name="ambient_subtitle">Hearing your surroundings</string>
+    <string name="off_subtitle">Noise control turned off</string>
+    <string name="wind_reduction_subtitle">Reducing wind noise on headset</string>
+
+    <!-- Battery -->
+    <string name="battery_percent">Battery %1$d%%</string>
+    <string name="battery_value_short">%1$d%%</string>
+    <string name="battery_value_unknown">--%%</string>
+    <string name="battery_unknown">Battery unavailable</string>
+
+    <!-- Connection status -->
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Not synced</string>
+    <string name="status_waiting">Syncing…</string>
+    <string name="status_error">Unavailable</string>
+
+    <!-- Disconnected state -->
+    <string name="disconnected_title">Ready to sync</string>
+    <string name="disconnected_subtitle">Pick a listening mode or refresh to read battery and settings.</string>
+
+    <!-- Waiting state -->
+    <string name="waiting_refresh_title">Syncing headset</string>
+    <string name="waiting_refresh_subtitle">Reading battery and listening mode</string>
+    <string name="waiting_mode_title">Switching mode</string>
+    <string name="waiting_mode_subtitle">Applying %1$s on headset</string>
+
+    <!-- Actions -->
+    <string name="refresh_headset">Refresh status</string>
+    <string name="sync_headset">Sync headset</string>
+    <string name="try_again">Try again</string>
+    <string name="updating_headset">Syncing…</string>
+
+    <!-- Errors -->
+    <string name="error_bluetooth_off_title">Bluetooth is off</string>
+    <string name="error_headset_not_found_title">Headset not found</string>
+    <string name="error_permission_title">Permission needed</string>
+    <string name="error_connection_title">Could not reach headset</string>
+    <string name="bluetooth_off">Turn on Bluetooth to connect to your Sony WH headphones.</string>
+    <string name="headset_not_found">Pair a supported Sony WH headset (XM3, XM4, XM5, XM6, CH720N, or ULT WEAR) in Bluetooth settings.</string>
+    <string name="bluetooth_denied">Allow Nearby devices access to control your headset.</string>
+    <string name="headset_request_failed">No response from headset. Check that it is powered on and close other headphone apps.</string>
+    <string name="mode_not_applied">Headset reported a different listening mode.</string>
+
+    <!-- Controls & accessibility -->
+    <string name="state_active">Active</string>
+    <string name="state_switching">Switching</string>
+    <string name="state_inactive">Not selected</string>
+    <string name="battery_refresh_action">Refresh headset status</string>
+    <string name="theme_switch_action">Switch two-tone theme. Current: %1$s</string>
+    <string name="theme_crimson_black">Red and Black</string>
+    <string name="theme_monochrome_dark">White and Black dark</string>
+    <string name="theme_monochrome_light">White and Black light</string>
+
+    <string name="speak_to_chat">Speak-to-Chat</string>
+    <string name="speak_to_chat_summary">Pause audio automatically when you speak</string>
+    <string name="speak_to_chat_refresh">Refresh status to read this setting</string>
+    <string name="speak_to_chat_not_applied">Headset reported a different Speak-to-Chat setting.</string>
+
+    <string name="ambient_level">Ambient level</string>
+    <string name="ambient_level_fraction">%1$d / 20</string>
+    <string name="focus_on_voice">Focus on voice</string>
+    <string name="ambient_not_applied">Headset reported a different Ambient setting.</string>
+</resources>
